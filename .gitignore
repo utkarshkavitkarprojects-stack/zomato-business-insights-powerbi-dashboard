@@ -1,0 +1,10 @@
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+**pycache**/
+.ipynb_checkpoints/
+.env
+.vscode/
+.pbix.lock
